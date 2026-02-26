@@ -1,0 +1,2 @@
+# odin-project
+javascript-training
